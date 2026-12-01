@@ -1,0 +1,197 @@
+{
+  "$schema_note": "Canonical registry of Hakka varieties aligned 1-to-1 with Hakka-Char-Tables slugs.",
+  "charTablesDefaultDir": "../Hakka-Char-Tables/data",
+  "skillsDefaultDir": "../sinitic-lexicon-skills",
+  "dialects": [
+    {
+      "slug": "dabu-baihou",
+      "schemaId": "dabu_baihou",
+      "upstreamId": "taibu",
+      "upstreamStatus": "pr_open_fix",
+      "name": "大埔百侯",
+      "subgroup": "粵臺片·梅惠小片",
+      "source": "何耿鏞《客家方言詞典》（2012）＋田調",
+      "charTable": "dabu-baihou/大埔百侯.tsv",
+      "preset": "hakka_taiwan",
+      "evalOptions": {
+        "文白讀": "文上白下",
+        "音標": "客家語拼音方案 (臺灣客拼)",
+        "標調方式": "數字調號"
+      },
+      "status": "implemented",
+      "testCase": ["書開三宵上", "shau3"],
+      "notes": "帶入韻尾轉換與調類細分，母本另含臺灣推薦用字批次。"
+    },
+    {
+      "slug": "hongkong-newterritories",
+      "schemaId": "hongkong_newterritories",
+      "upstreamId": "hionggong",
+      "upstreamStatus": "pr_open_feature",
+      "name": "香港新界",
+      "subgroup": "粵臺片·梅惠小片",
+      "source": "劉鎮發《香港客家話研究》（2022）／評測對照 HKILANG《發音字典》",
+      "charTable": "hongkong-newterritories/香港新界.tsv",
+      "preset": "hakka_taiwan",
+      "evalOptions": {
+        "文白讀": "文上白下",
+        "音標": "客家語拼音方案 (臺灣客拼)",
+        "標調方式": "數字調號"
+      },
+      "status": "implemented",
+      "testCase": ["書開三宵上", "sau3"],
+      "notes": "設 y 聲母表音位性 /j/；流攝讀 eu；三四等保留 ien/ied。"
+    },
+    {
+      "slug": "xingning",
+      "schemaId": "xingning",
+      "upstreamId": "shinnien",
+      "upstreamStatus": "pr_open_new",
+      "name": "興寧",
+      "subgroup": "粵臺片·梅惠小片",
+      "source": "饒秉才《興寧客家話詞典》（2017）",
+      "charTable": "xingning/興寧.tsv",
+      "preset": "hakka_taiwan",
+      "evalOptions": {
+        "文白讀": "文上白下",
+        "音標": "客家語拼音方案 (臺灣客拼)",
+        "標調方式": "數字調號"
+      },
+      "status": "implemented",
+      "testCase": ["書開三宵上", "shau3"],
+      "notes": "翹舌音 zh/ch/sh/rh；無 -m/-p，併入 -n/-d。"
+    },
+    {
+      "slug": "wuhua",
+      "schemaId": "wuhua",
+      "upstreamId": "ngfa",
+      "upstreamStatus": "pr_open_new",
+      "name": "五華（華城）",
+      "subgroup": "粵臺片·梅惠小片",
+      "source": "朱炳玉《五華客家話研究》（2010）",
+      "charTable": "wuhua/五華.tsv",
+      "preset": "hakka_taiwan",
+      "evalOptions": {
+        "文白讀": "文上白下",
+        "音標": "客家語拼音方案 (臺灣客拼)",
+        "標調方式": "數字調號"
+      },
+      "status": "implemented",
+      "testCase": ["書開三宵上", "shau3"],
+      "notes": "知三章讀舌葉音 zh/ch/sh；通 ung/ug、宕 ong/og；濁去歸上。"
+    },
+    {
+      "slug": "meixian",
+      "schemaId": "meixian",
+      "upstreamId": "moiyen",
+      "upstreamStatus": "local_only",
+      "name": "梅縣（梅城）",
+      "subgroup": "粵臺片·梅惠小片",
+      "source": "張維耿《客家方言標準音詞典》（2020）",
+      "charTable": "meixian/梅縣.tsv",
+      "preset": "hakka_taiwan",
+      "evalOptions": {
+        "文白讀": "文上白下",
+        "音標": "客家語拼音方案 (臺灣客拼)",
+        "標調方式": "數字調號"
+      },
+      "status": "profiled",
+      "testCase": null,
+      "notes": "待建規則：尖音 zi/ci/si、[ə] 併寫 iim/iin/iib/iid、成音節 m/n。"
+    },
+    {
+      "slug": "changting",
+      "schemaId": "changting",
+      "upstreamId": "chongtin",
+      "upstreamStatus": "local_only",
+      "name": "長汀",
+      "subgroup": "汀州片",
+      "source": "周存《長汀話詞典》（2023）",
+      "charTable": "changting/長汀.tsv",
+      "preset": "hakka_taiwan",
+      "evalOptions": {
+        "文白讀": "文上白下",
+        "音標": "客家語拼音方案 (臺灣客拼)",
+        "標調方式": "數字調號"
+      },
+      "status": "profiled",
+      "testCase": null,
+      "notes": "待建規則：無入聲五調、-ng 單鼻尾、j/q/x 與 zh/ch/sh 分立、o/oo 分立；字表尚含多字詞對齊待回核項。"
+    },
+    {
+      "slug": "shenzhen-baoan",
+      "schemaId": "shenzhen_baoan",
+      "upstreamId": null,
+      "upstreamStatus": "local_only",
+      "name": "深圳寶安",
+      "subgroup": "粵臺片·梅惠小片",
+      "source": "《客家話大辭典》寶安腔網絡版",
+      "charTable": "shenzhen-baoan/深圳寶安.tsv",
+      "preset": "hakka_taiwan",
+      "evalOptions": {
+        "文白讀": "文上白下",
+        "音標": "客家語拼音方案 (臺灣客拼)",
+        "標調方式": "數字調號"
+      },
+      "status": "profiled",
+      "testCase": null,
+      "notes": "待建規則：設 y 聲母、流攝讀 iu、詞條收錄最廣（14,934 字）。"
+    },
+    {
+      "slug": "huiyang-1987",
+      "schemaId": "huiyang_1987",
+      "upstreamId": null,
+      "upstreamStatus": "local_only",
+      "name": "惠陽（1987）",
+      "subgroup": "粵臺片·梅惠小片",
+      "source": "周日健〈廣東省惠陽客家話音系〉（1987）",
+      "charTable": "huiyang-1987/惠陽1987.tsv",
+      "preset": "hakka_taiwan",
+      "evalOptions": {
+        "文白讀": "文上白下",
+        "音標": "客家語拼音方案 (臺灣客拼)",
+        "標調方式": "數字調號"
+      },
+      "status": "profiled",
+      "testCase": null,
+      "notes": "待建規則：泥來不混、遇三 u、保留 ian/iad；與惠陽淡水形成同區雙點對照。"
+    },
+    {
+      "slug": "huiyang-danshui",
+      "schemaId": "huiyang_danshui",
+      "upstreamId": null,
+      "upstreamStatus": "local_only",
+      "name": "惠陽淡水",
+      "subgroup": "粵臺片·梅惠小片",
+      "source": "《惠陽縣志》方言篇（2003）",
+      "charTable": "huiyang-danshui/惠陽淡水.tsv",
+      "preset": "hakka_taiwan",
+      "evalOptions": {
+        "文白讀": "文上白下",
+        "音標": "客家語拼音方案 (臺灣客拼)",
+        "標調方式": "數字調號"
+      },
+      "status": "profiled",
+      "testCase": null,
+      "notes": "待建規則：小樣本（991 字），泥來合流 l、遇三 iu、三四等無 i 介音。"
+    },
+    {
+      "slug": "huidong-daling",
+      "schemaId": "huidong_daling",
+      "upstreamId": null,
+      "upstreamStatus": "local_only",
+      "name": "惠東大嶺",
+      "subgroup": "粵臺片·梅惠小片",
+      "source": "《客家話通用詞典》（2004）＋周日健（1994）",
+      "charTable": "huidong-daling/惠東大嶺.tsv",
+      "preset": "hakka_taiwan",
+      "evalOptions": {
+        "文白讀": "文上白下",
+        "音標": "客家語拼音方案 (臺灣客拼)",
+        "標調方式": "數字調號"
+      },
+      "status": "profiled",
+      "testCase": null,
+      "notes": "待建規則：小樣本（914 字），惠東新惠音系對照驗證。"
+    }
+  ]
+}

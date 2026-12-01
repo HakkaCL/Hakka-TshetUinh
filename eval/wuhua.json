@@ -1,0 +1,330 @@
+{
+  "slug": "wuhua",
+  "name": "五華（華城）",
+  "subgroup": "粵臺片·梅惠小片",
+  "upstreamId": "ngfa",
+  "options": {
+    "文白讀": "文上白下",
+    "音標": "客家語拼音方案 (臺灣客拼)",
+    "標調方式": "數字調號"
+  },
+  "deriver": "wuhua.js",
+  "effectiveLines": 270,
+  "hygieneWarnings": [],
+  "optionsCount": 3,
+  "positionsTotal": 3804,
+  "positionsPassed": 3804,
+  "positionsFailed": 0,
+  "samplePosErrors": [],
+  "eval": {
+    "table": "五華.tsv",
+    "pronCol": "客拼",
+    "heldout": "full",
+    "allChars": {
+      "n": 3529,
+      "layer1Pct": 67.3,
+      "layer2Pct": 62.4,
+      "unionPct": 73.7
+    },
+    "strict1to1": {
+      "n": 2308,
+      "layer1Pct": 66.6,
+      "unionPct": 73.6,
+      "iniPct": 88.8,
+      "finPct": 88.1,
+      "tonePct": 85.4
+    },
+    "perShe": [
+      {
+        "she": "通",
+        "n": 153,
+        "wholePct": 77.8,
+        "finPct": 92.2
+      },
+      {
+        "she": "江",
+        "n": 28,
+        "wholePct": 64.3,
+        "finPct": 82.1
+      },
+      {
+        "she": "止",
+        "n": 229,
+        "wholePct": 77.3,
+        "finPct": 93
+      },
+      {
+        "she": "遇",
+        "n": 183,
+        "wholePct": 68.3,
+        "finPct": 91.3
+      },
+      {
+        "she": "蟹",
+        "n": 198,
+        "wholePct": 66.2,
+        "finPct": 80.3
+      },
+      {
+        "she": "臻",
+        "n": 198,
+        "wholePct": 68.2,
+        "finPct": 82.3
+      },
+      {
+        "she": "山",
+        "n": 303,
+        "wholePct": 73.6,
+        "finPct": 84.2
+      },
+      {
+        "she": "效",
+        "n": 163,
+        "wholePct": 86.5,
+        "finPct": 95.7
+      },
+      {
+        "she": "果",
+        "n": 56,
+        "wholePct": 69.6,
+        "finPct": 87.5
+      },
+      {
+        "she": "假",
+        "n": 63,
+        "wholePct": 87.3,
+        "finPct": 93.7
+      },
+      {
+        "she": "宕",
+        "n": 166,
+        "wholePct": 80.1,
+        "finPct": 91.6
+      },
+      {
+        "she": "梗",
+        "n": 164,
+        "wholePct": 65.9,
+        "finPct": 81.1
+      },
+      {
+        "she": "曾",
+        "n": 71,
+        "wholePct": 73.2,
+        "finPct": 87.3
+      },
+      {
+        "she": "流",
+        "n": 134,
+        "wholePct": 74.6,
+        "finPct": 94.8
+      },
+      {
+        "she": "深",
+        "n": 60,
+        "wholePct": 68.3,
+        "finPct": 81.7
+      },
+      {
+        "she": "咸",
+        "n": 139,
+        "wholePct": 72.7,
+        "finPct": 90.6
+      }
+    ],
+    "topInitialResiduals": [
+      [
+        "並母(一): p → b",
+        5
+      ],
+      [
+        "常母(三開): sh → ch",
+        5
+      ]
+    ],
+    "topFinalResiduals": [],
+    "topToneResiduals": [
+      [
+        "去聲 全清: 5 → 3",
+        31
+      ],
+      [
+        "去聲 次濁: 3 → 5",
+        24
+      ],
+      [
+        "平聲 次濁: 2 → 1",
+        18
+      ],
+      [
+        "去聲 全濁: 3 → 5",
+        18
+      ],
+      [
+        "入聲 全清: 7 → 8",
+        17
+      ],
+      [
+        "入聲 全濁: 8 → 7",
+        17
+      ],
+      [
+        "平聲 全濁: 2 → 1",
+        16
+      ],
+      [
+        "上聲 全清: 3 → 1",
+        13
+      ]
+    ]
+  },
+  "heldoutFold0": {
+    "table": "五華.tsv",
+    "pronCol": "客拼",
+    "heldout": "fold 0/5",
+    "allChars": {
+      "n": 743,
+      "layer1Pct": 66.6,
+      "layer2Pct": 62.2,
+      "unionPct": 74.2
+    },
+    "strict1to1": {
+      "n": 486,
+      "layer1Pct": 64.4,
+      "unionPct": 73.7,
+      "iniPct": 89.1,
+      "finPct": 88.9,
+      "tonePct": 86
+    },
+    "perShe": [
+      {
+        "she": "通",
+        "n": 29,
+        "wholePct": 65.5,
+        "finPct": 89.7
+      },
+      {
+        "she": "江",
+        "n": 7,
+        "wholePct": 57.1,
+        "finPct": 71.4
+      },
+      {
+        "she": "止",
+        "n": 54,
+        "wholePct": 81.5,
+        "finPct": 94.4
+      },
+      {
+        "she": "遇",
+        "n": 31,
+        "wholePct": 67.7,
+        "finPct": 90.3
+      },
+      {
+        "she": "蟹",
+        "n": 39,
+        "wholePct": 61.5,
+        "finPct": 79.5
+      },
+      {
+        "she": "臻",
+        "n": 46,
+        "wholePct": 63,
+        "finPct": 82.6
+      },
+      {
+        "she": "山",
+        "n": 67,
+        "wholePct": 76.1,
+        "finPct": 85.1
+      },
+      {
+        "she": "效",
+        "n": 38,
+        "wholePct": 86.8,
+        "finPct": 97.4
+      },
+      {
+        "she": "果",
+        "n": 6,
+        "wholePct": 50,
+        "finPct": 66.7
+      },
+      {
+        "she": "假",
+        "n": 10,
+        "wholePct": 90,
+        "finPct": 90
+      },
+      {
+        "she": "宕",
+        "n": 44,
+        "wholePct": 84.1,
+        "finPct": 93.2
+      },
+      {
+        "she": "梗",
+        "n": 28,
+        "wholePct": 57.1,
+        "finPct": 89.3
+      },
+      {
+        "she": "曾",
+        "n": 16,
+        "wholePct": 87.5,
+        "finPct": 93.8
+      },
+      {
+        "she": "流",
+        "n": 37,
+        "wholePct": 81.1,
+        "finPct": 94.6
+      },
+      {
+        "she": "深",
+        "n": 9,
+        "wholePct": 77.8,
+        "finPct": 88.9
+      },
+      {
+        "she": "咸",
+        "n": 25,
+        "wholePct": 68,
+        "finPct": 88
+      }
+    ],
+    "topInitialResiduals": [],
+    "topFinalResiduals": [],
+    "topToneResiduals": [
+      [
+        "去聲 全清: 5 → 3",
+        7
+      ],
+      [
+        "去聲 全濁: 3 → 5",
+        5
+      ],
+      [
+        "入聲 全濁: 8 → 7",
+        4
+      ],
+      [
+        "去聲 次濁: 3 → 5",
+        4
+      ],
+      [
+        "入聲 全清: 7 → 8",
+        4
+      ],
+      [
+        "平聲 次濁: 2 → 1",
+        4
+      ],
+      [
+        "去聲 次清: 5 → 3",
+        4
+      ]
+    ]
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "slug": "hongkong-newterritories",
+  "name": "香港新界",
+  "subgroup": "粵臺片·梅惠小片",
+  "upstreamId": "hionggong",
+  "options": {
+    "文白讀": "文上白下",
+    "音標": "客家語拼音方案 (臺灣客拼)",
+    "標調方式": "數字調號"
+  },
+  "deriver": "hongkong-newterritories.js",
+  "effectiveLines": 244,
+  "hygieneWarnings": [],
+  "optionsCount": 8,
+  "positionsTotal": 3804,
+  "positionsPassed": 3804,
+  "positionsFailed": 0,
+  "samplePosErrors": [],
+  "eval": {
+    "table": "香港新界.tsv",
+    "pronCol": "客拼",
+    "heldout": "full",
+    "allChars": {
+      "n": 8449,
+      "layer1Pct": 67,
+      "layer2Pct": 55.8,
+      "unionPct": 72.8
+    },
+    "strict1to1": {
+      "n": 5769,
+      "layer1Pct": 66.2,
+      "unionPct": 72.4,
+      "iniPct": 86.9,
+      "finPct": 88.8,
+      "tonePct": 87.8
+    },
+    "perShe": [
+      {
+        "she": "通",
+        "n": 383,
+        "wholePct": 80.4,
+        "finPct": 96.1
+      },
+      {
+        "she": "江",
+        "n": 73,
+        "wholePct": 57.5,
+        "finPct": 76.7
+      },
+      {
+        "she": "止",
+        "n": 630,
+        "wholePct": 74.4,
+        "finPct": 94.8
+      },
+      {
+        "she": "遇",
+        "n": 504,
+        "wholePct": 76.6,
+        "finPct": 92.7
+      },
+      {
+        "she": "蟹",
+        "n": 492,
+        "wholePct": 67.5,
+        "finPct": 85.4
+      },
+      {
+        "she": "臻",
+        "n": 512,
+        "wholePct": 67.2,
+        "finPct": 85.9
+      },
+      {
+        "she": "山",
+        "n": 757,
+        "wholePct": 66.7,
+        "finPct": 81
+      },
+      {
+        "she": "效",
+        "n": 368,
+        "wholePct": 82.6,
+        "finPct": 95.9
+      },
+      {
+        "she": "果",
+        "n": 122,
+        "wholePct": 75.4,
+        "finPct": 90.2
+      },
+      {
+        "she": "假",
+        "n": 125,
+        "wholePct": 80.8,
+        "finPct": 96
+      },
+      {
+        "she": "宕",
+        "n": 410,
+        "wholePct": 77.8,
+        "finPct": 93.9
+      },
+      {
+        "she": "梗",
+        "n": 472,
+        "wholePct": 66.7,
+        "finPct": 83.3
+      },
+      {
+        "she": "曾",
+        "n": 164,
+        "wholePct": 74.4,
+        "finPct": 85.4
+      },
+      {
+        "she": "流",
+        "n": 294,
+        "wholePct": 78.6,
+        "finPct": 89.5
+      },
+      {
+        "she": "深",
+        "n": 135,
+        "wholePct": 69.6,
+        "finPct": 88.9
+      },
+      {
+        "she": "咸",
+        "n": 328,
+        "wholePct": 65.2,
+        "finPct": 85.4
+      }
+    ],
+    "topInitialResiduals": [
+      [
+        "羣母(三開): k → g",
+        17
+      ],
+      [
+        "從母(三開): c → z",
+        15
+      ],
+      [
+        "見母(三合): g → k",
+        14
+      ],
+      [
+        "見母(一合): g → k",
+        12
+      ],
+      [
+        "邪母(三開): s → c",
+        12
+      ],
+      [
+        "見母(三開): g → k",
+        11
+      ],
+      [
+        "匣母(一): h → f",
+        11
+      ],
+      [
+        "書母(三開): s → c",
+        11
+      ],
+      [
+        "日母(三開): y → ng",
+        10
+      ],
+      [
+        "泥母(四開): ng → l",
+        10
+      ],
+      [
+        "定母(四開): t → d",
+        10
+      ],
+      [
+        "日母(三開): ng → y",
+        9
+      ]
+    ],
+    "topFinalResiduals": [
+      [
+        "山三開 仙韻 章組: en → ien",
+        16
+      ],
+      [
+        "蟹四開 齊韻 端組: i/oi → ai",
+        13
+      ],
+      [
+        "臻三開 真韻 見組: in → iun",
+        10
+      ],
+      [
+        "臻三開 真韻 日母: in → iun",
+        8
+      ],
+      [
+        "蟹一合 泰韻 見組: ui/oi → ai",
+        8
+      ],
+      [
+        "臻三 真韻 幫組: in → en",
+        7
+      ],
+      [
+        "梗四開 青韻 端組: in/iang → en",
+        6
+      ],
+      [
+        "梗四 青韻 幫組: id/iag → ed",
+        6
+      ],
+      [
+        "山四 先韻 幫組: ied → ed",
+        6
+      ],
+      [
+        "山三開 仙韻 知組: en → ien",
+        6
+      ],
+      [
+        "遇三開 魚韻 精組: i → u",
+        6
+      ],
+      [
+        "山一合 寒韻 來母: on → an",
+        6
+      ],
+      [
+        "梗二 耕韻 幫組: en/ang → in",
+        5
+      ],
+      [
+        "曾一開 登韻 來母: en → in",
+        5
+      ],
+      [
+        "流三 尤韻 莊組: eu → iu",
+        5
+      ]
+    ],
+    "topToneResiduals": [
+      [
+        "入聲 全濁: 8 → 7",
+        65
+      ],
+      [
+        "平聲 全濁: 2 → 1",
+        63
+      ],
+      [
+        "上聲 全濁: 5/1 → 3",
+        61
+      ],
+      [
+        "去聲 全清: 5 → 3",
+        45
+      ],
+      [
+        "平聲 次清: 1 → 2",
+        39
+      ],
+      [
+        "平聲 全清: 1 → 2",
+        37
+      ],
+      [
+        "去聲 次濁: 5 → 3",
+        33
+      ],
+      [
+        "上聲 全清: 3 → 5",
+        30
+      ]
+    ]
+  },
+  "heldoutFold0": {
+    "table": "香港新界.tsv",
+    "pronCol": "客拼",
+    "heldout": "fold 0/5",
+    "allChars": {
+      "n": 1790,
+      "layer1Pct": 68,
+      "layer2Pct": 55.9,
+      "unionPct": 73.1
+    },
+    "strict1to1": {
+      "n": 1233,
+      "layer1Pct": 67,
+      "unionPct": 72.1,
+      "iniPct": 88.6,
+      "finPct": 89.1,
+      "tonePct": 86.2
+    },
+    "perShe": [
+      {
+        "she": "通",
+        "n": 66,
+        "wholePct": 83.3,
+        "finPct": 95.5
+      },
+      {
+        "she": "江",
+        "n": 19,
+        "wholePct": 42.1,
+        "finPct": 78.9
+      },
+      {
+        "she": "止",
+        "n": 147,
+        "wholePct": 80.3,
+        "finPct": 93.2
+      },
+      {
+        "she": "遇",
+        "n": 105,
+        "wholePct": 67.6,
+        "finPct": 92.4
+      },
+      {
+        "she": "蟹",
+        "n": 104,
+        "wholePct": 68.3,
+        "finPct": 85.6
+      },
+      {
+        "she": "臻",
+        "n": 104,
+        "wholePct": 58.7,
+        "finPct": 81.7
+      },
+      {
+        "she": "山",
+        "n": 153,
+        "wholePct": 69.3,
+        "finPct": 85
+      },
+      {
+        "she": "效",
+        "n": 103,
+        "wholePct": 76.7,
+        "finPct": 91.3
+      },
+      {
+        "she": "果",
+        "n": 19,
+        "wholePct": 68.4,
+        "finPct": 78.9
+      },
+      {
+        "she": "假",
+        "n": 18,
+        "wholePct": 77.8,
+        "finPct": 100
+      },
+      {
+        "she": "宕",
+        "n": 106,
+        "wholePct": 84.9,
+        "finPct": 98.1
+      },
+      {
+        "she": "梗",
+        "n": 90,
+        "wholePct": 64.4,
+        "finPct": 85.6
+      },
+      {
+        "she": "曾",
+        "n": 30,
+        "wholePct": 80,
+        "finPct": 90
+      },
+      {
+        "she": "流",
+        "n": 90,
+        "wholePct": 80,
+        "finPct": 90
+      },
+      {
+        "she": "深",
+        "n": 21,
+        "wholePct": 57.1,
+        "finPct": 85.7
+      },
+      {
+        "she": "咸",
+        "n": 58,
+        "wholePct": 63.8,
+        "finPct": 84.5
+      }
+    ],
+    "topInitialResiduals": [
+      [
+        "羣母(三開): k → g",
+        12
+      ],
+      [
+        "影母(二): ∅ → v",
+        6
+      ],
+      [
+        "清母(三開): c → z",
+        5
+      ],
+      [
+        "澄母(三開): c → s",
+        4
+      ],
+      [
+        "邪母(三開): s → c",
+        4
+      ],
+      [
+        "見母(一合): g → k",
+        4
+      ],
+      [
+        "日母(三合): y → l",
+        4
+      ]
+    ],
+    "topFinalResiduals": [
+      [
+        "臻三開 真韻 日母: in → iun",
+        7
+      ],
+      [
+        "臻三開 真韻 見組: in → iun",
+        6
+      ],
+      [
+        "山四 先韻 幫組: ied → ed",
+        6
+      ],
+      [
+        "遇三開 魚韻 精組: i → u",
+        5
+      ],
+      [
+        "山三開 仙韻 見組: ien → en",
+        4
+      ],
+      [
+        "蟹四開 齊韻 見組: i/oi → ai",
+        4
+      ]
+    ],
+    "topToneResiduals": [
+      [
+        "上聲 全濁: 5/1 → 3",
+        20
+      ],
+      [
+        "去聲 全清: 5 → 3",
+        16
+      ],
+      [
+        "平聲 全濁: 2 → 1",
+        15
+      ],
+      [
+        "平聲 次清: 1 → 2",
+        13
+      ],
+      [
+        "去聲 全濁: 5 → 3",
+        13
+      ],
+      [
+        "上聲 次清: 3 → 5",
+        10
+      ],
+      [
+        "去聲 次濁: 5 → 3",
+        7
+      ],
+      [
+        "入聲 全濁: 8 → 7",
+        7
+      ]
+    ]
+  }
+}

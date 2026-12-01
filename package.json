@@ -1,0 +1,51 @@
+{
+  "name": "hakka-tshetuinh",
+  "version": "0.1.0",
+  "description": "Executable Qieyun-to-Hakka diachronic phonological derivation schemas, profiles, exception analyses, and cross-dialect synthesis across 10 Hakka varieties.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "default": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "schemas",
+    "dialects.json"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
+    "build": "node build/main.js",
+    "test": "node test/main.js",
+    "profile": "python3 scripts/run_profiles.py",
+    "eval": "node scripts/run_evals.mjs",
+    "synthesize": "python3 scripts/synthesize.py",
+    "export-upstream": "node scripts/export_upstream.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HakkaCL/Hakka-TshetUinh.git"
+  },
+  "keywords": [
+    "hakka",
+    "historical-linguistics",
+    "middle-chinese",
+    "qieyun",
+    "tshet-uinh",
+    "phonology"
+  ],
+  "author": "HakkaCL",
+  "license": "MIT",
+  "dependencies": {
+    "tshet-uinh": "^0.15.1",
+    "tshet-uinh-deriver-tools": "^0.2.0"
+  },
+  "devDependencies": {
+    "@stylistic/eslint-plugin-js": "^2.11.0",
+    "eslint": "^9.15.0"
+  }
+}
