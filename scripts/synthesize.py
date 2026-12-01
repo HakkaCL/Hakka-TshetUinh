@@ -195,23 +195,21 @@ def build_overview(reg: dict, profiles: dict, evals: dict) -> str:
                 lines.append(f"- **{label}**: {formatted}")
         lines.append("")
 
-    lines.append("## 3. 待建方言點畫像預警與文白候選 Splits\n")
-    for d in reg["dialects"]:
-        slug = d["slug"]
-        if slug in evals:
-            continue
-        p = profiles.get(slug)
-        if not p:
-            continue
-        lines.append(f"### {d['name']}（`{slug}`）\n")
-        lines.append(f"- **入聲韻尾偵測**: {p.get('stop_coda_note', '-')}")
-        for w in p.get("warnings", []):
-            lines.append(f"- **預警**: {w}")
-        splits = p.get("splits", [])
-        if splits:
-            top_splits = "; ".join(f"{dim}/{ctx}: {desc}" for dim, ctx, desc in splits[:8])
-            lines.append(f"- **Top 候選層次／分叉點（共 {len(splits)} 處）**: {top_splits}")
-        lines.append("")
+    pending = [d for d in reg["dialects"] if d["slug"] not in evals and d["slug"] in profiles]
+    if pending:
+        lines.append("## 3. 待建方言點畫像預警與文白候選 Splits\n")
+        for d in pending:
+            slug = d["slug"]
+            p = profiles[slug]
+            lines.append(f"### {d['name']}（`{slug}`）\n")
+            lines.append(f"- **入聲韻尾偵測**: {p.get('stop_coda_note', '-')}")
+            for w in p.get("warnings", []):
+                lines.append(f"- **預警**: {w}")
+            splits = p.get("splits", [])
+            if splits:
+                top_splits = "; ".join(f"{dim}/{ctx}: {desc}" for dim, ctx, desc in splits[:8])
+                lines.append(f"- **Top 候選層次／分叉點（共 {len(splits)} 處）**: {top_splits}")
+            lines.append("")
 
     return "\n".join(lines)
 

@@ -1,0 +1,262 @@
+{
+  "slug": "huidong-daling",
+  "name": "惠東大嶺",
+  "subgroup": "粵臺片·梅惠小片",
+  "upstreamId": null,
+  "options": {
+    "文白讀": "文上白下",
+    "音標": "客家語拼音方案 (臺灣客拼)",
+    "標調方式": "數字調號"
+  },
+  "deriver": "huidong-daling.js",
+  "effectiveLines": 233,
+  "hygieneWarnings": [],
+  "optionsCount": 3,
+  "positionsTotal": 3804,
+  "positionsPassed": 3804,
+  "positionsFailed": 0,
+  "samplePosErrors": [],
+  "eval": {
+    "table": "惠東大嶺.tsv",
+    "pronCol": "客拼",
+    "heldout": "full",
+    "allChars": {
+      "n": 631,
+      "layer1Pct": 61.3,
+      "layer2Pct": 68.8,
+      "unionPct": 74.5
+    },
+    "strict1to1": {
+      "n": 418,
+      "layer1Pct": 62.2,
+      "unionPct": 74.9,
+      "iniPct": 90.7,
+      "finPct": 83.7,
+      "tonePct": 86.1
+    },
+    "perShe": [
+      {
+        "she": "通",
+        "n": 29,
+        "wholePct": 89.7,
+        "finPct": 96.6
+      },
+      {
+        "she": "江",
+        "n": 8,
+        "wholePct": 87.5,
+        "finPct": 87.5
+      },
+      {
+        "she": "止",
+        "n": 35,
+        "wholePct": 80,
+        "finPct": 88.6
+      },
+      {
+        "she": "遇",
+        "n": 28,
+        "wholePct": 78.6,
+        "finPct": 96.4
+      },
+      {
+        "she": "蟹",
+        "n": 30,
+        "wholePct": 80,
+        "finPct": 80
+      },
+      {
+        "she": "臻",
+        "n": 28,
+        "wholePct": 75,
+        "finPct": 82.1
+      },
+      {
+        "she": "山",
+        "n": 54,
+        "wholePct": 72.2,
+        "finPct": 79.6
+      },
+      {
+        "she": "效",
+        "n": 31,
+        "wholePct": 64.5,
+        "finPct": 77.4
+      },
+      {
+        "she": "果",
+        "n": 15,
+        "wholePct": 73.3,
+        "finPct": 80
+      },
+      {
+        "she": "假",
+        "n": 17,
+        "wholePct": 70.6,
+        "finPct": 76.5
+      },
+      {
+        "she": "宕",
+        "n": 32,
+        "wholePct": 71.9,
+        "finPct": 81.3
+      },
+      {
+        "she": "梗",
+        "n": 43,
+        "wholePct": 72.1,
+        "finPct": 76.7
+      },
+      {
+        "she": "曾",
+        "n": 18,
+        "wholePct": 66.7,
+        "finPct": 77.8
+      },
+      {
+        "she": "流",
+        "n": 21,
+        "wholePct": 76.2,
+        "finPct": 90.5
+      },
+      {
+        "she": "深",
+        "n": 10,
+        "wholePct": 90,
+        "finPct": 100
+      },
+      {
+        "she": "咸",
+        "n": 19,
+        "wholePct": 63.2,
+        "finPct": 84.2
+      }
+    ],
+    "topInitialResiduals": [],
+    "topFinalResiduals": [],
+    "topToneResiduals": [
+      [
+        "平聲 次濁: 2 → 1",
+        5
+      ],
+      [
+        "去聲 全清: 5 → 1",
+        4
+      ]
+    ]
+  },
+  "heldoutFold0": {
+    "table": "惠東大嶺.tsv",
+    "pronCol": "客拼",
+    "heldout": "fold 0/5",
+    "allChars": {
+      "n": 130,
+      "layer1Pct": 68.5,
+      "layer2Pct": 69.2,
+      "unionPct": 77.7
+    },
+    "strict1to1": {
+      "n": 91,
+      "layer1Pct": 69.2,
+      "unionPct": 78,
+      "iniPct": 96.7,
+      "finPct": 86.8,
+      "tonePct": 86.8
+    },
+    "perShe": [
+      {
+        "she": "通",
+        "n": 5,
+        "wholePct": 100,
+        "finPct": 100
+      },
+      {
+        "she": "江",
+        "n": 2,
+        "wholePct": 100,
+        "finPct": 100
+      },
+      {
+        "she": "止",
+        "n": 11,
+        "wholePct": 100,
+        "finPct": 100
+      },
+      {
+        "she": "遇",
+        "n": 6,
+        "wholePct": 100,
+        "finPct": 100
+      },
+      {
+        "she": "蟹",
+        "n": 7,
+        "wholePct": 71.4,
+        "finPct": 71.4
+      },
+      {
+        "she": "臻",
+        "n": 6,
+        "wholePct": 83.3,
+        "finPct": 100
+      },
+      {
+        "she": "山",
+        "n": 9,
+        "wholePct": 77.8,
+        "finPct": 88.9
+      },
+      {
+        "she": "效",
+        "n": 15,
+        "wholePct": 73.3,
+        "finPct": 86.7
+      },
+      {
+        "she": "假",
+        "n": 3,
+        "wholePct": 33.3,
+        "finPct": 33.3
+      },
+      {
+        "she": "宕",
+        "n": 8,
+        "wholePct": 75,
+        "finPct": 87.5
+      },
+      {
+        "she": "梗",
+        "n": 3,
+        "wholePct": 33.3,
+        "finPct": 33.3
+      },
+      {
+        "she": "曾",
+        "n": 6,
+        "wholePct": 66.7,
+        "finPct": 83.3
+      },
+      {
+        "she": "流",
+        "n": 7,
+        "wholePct": 71.4,
+        "finPct": 85.7
+      },
+      {
+        "she": "深",
+        "n": 1,
+        "wholePct": 100,
+        "finPct": 100
+      },
+      {
+        "she": "咸",
+        "n": 2,
+        "wholePct": 50,
+        "finPct": 100
+      }
+    ],
+    "topInitialResiduals": [],
+    "topFinalResiduals": [],
+    "topToneResiduals": []
+  }
+}

@@ -54,13 +54,17 @@ for (const d of registry.dialects) {
 
     const cfg = scheme.方案設定();
     const 音標Opt = (cfg.列表 || []).find(item => Array.isArray(item) && item[0] === '音標');
+    const 標調Opt = (cfg.列表 || []).find(item => Array.isArray(item) && item[0] === '標調方式');
     if (音標Opt && Array.isArray(音標Opt[1])) {
       const samplePos = 音韻地位.from描述('書開三宵上');
+      const toneVariants = (標調Opt && Array.isArray(標調Opt[1])) ? 標調Opt[1].slice(1) : [null];
       for (const variant of 音標Opt[1].slice(1)) {
-        const variantDeriver = scheme({ 音標: variant });
-        const out = variantDeriver(samplePos);
-        if (typeof out !== 'string' || !out.trim()) {
-          throw new Error(`Option 音標=${variant} returned empty result`);
+        for (const toneMode of toneVariants) {
+          const opts = toneMode ? { 音標: variant, 標調方式: toneMode } : { 音標: variant };
+          const out = scheme(opts)(samplePos);
+          if (typeof out !== 'string' || !out.trim()) {
+            throw new Error(`Option 音標=${variant}, 標調=${toneMode} returned empty result`);
+          }
         }
       }
     }

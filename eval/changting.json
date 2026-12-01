@@ -1,0 +1,305 @@
+{
+  "slug": "changting",
+  "name": "長汀",
+  "subgroup": "汀州片",
+  "upstreamId": "chongtin",
+  "options": {
+    "文白讀": "文上白下",
+    "音標": "客家語拼音方案 (臺灣客拼)",
+    "標調方式": "數字調號"
+  },
+  "deriver": "changting.js",
+  "effectiveLines": 308,
+  "hygieneWarnings": [],
+  "optionsCount": 3,
+  "positionsTotal": 3804,
+  "positionsPassed": 3804,
+  "positionsFailed": 0,
+  "samplePosErrors": [],
+  "eval": {
+    "table": "長汀.tsv",
+    "pronCol": "客拼",
+    "heldout": "full",
+    "allChars": {
+      "n": 3418,
+      "layer1Pct": 62.7,
+      "layer2Pct": 50.3,
+      "unionPct": 70
+    },
+    "strict1to1": {
+      "n": 2073,
+      "layer1Pct": 63.4,
+      "unionPct": 71,
+      "iniPct": 88.4,
+      "finPct": 88.6,
+      "tonePct": 85.2
+    },
+    "perShe": [
+      {
+        "she": "通",
+        "n": 138,
+        "wholePct": 79,
+        "finPct": 92.8
+      },
+      {
+        "she": "江",
+        "n": 32,
+        "wholePct": 68.8,
+        "finPct": 84.4
+      },
+      {
+        "she": "止",
+        "n": 203,
+        "wholePct": 67.5,
+        "finPct": 87.2
+      },
+      {
+        "she": "遇",
+        "n": 170,
+        "wholePct": 71.2,
+        "finPct": 91.8
+      },
+      {
+        "she": "蟹",
+        "n": 179,
+        "wholePct": 68.2,
+        "finPct": 86
+      },
+      {
+        "she": "臻",
+        "n": 157,
+        "wholePct": 73.9,
+        "finPct": 91.1
+      },
+      {
+        "she": "山",
+        "n": 265,
+        "wholePct": 65.3,
+        "finPct": 81.5
+      },
+      {
+        "she": "效",
+        "n": 150,
+        "wholePct": 80,
+        "finPct": 95.3
+      },
+      {
+        "she": "果",
+        "n": 59,
+        "wholePct": 64.4,
+        "finPct": 83.1
+      },
+      {
+        "she": "假",
+        "n": 51,
+        "wholePct": 78.4,
+        "finPct": 90.2
+      },
+      {
+        "she": "宕",
+        "n": 172,
+        "wholePct": 75,
+        "finPct": 92.4
+      },
+      {
+        "she": "梗",
+        "n": 165,
+        "wholePct": 61.2,
+        "finPct": 86.7
+      },
+      {
+        "she": "曾",
+        "n": 57,
+        "wholePct": 71.9,
+        "finPct": 91.2
+      },
+      {
+        "she": "流",
+        "n": 112,
+        "wholePct": 80.4,
+        "finPct": 91.1
+      },
+      {
+        "she": "深",
+        "n": 48,
+        "wholePct": 70.8,
+        "finPct": 87.5
+      },
+      {
+        "she": "咸",
+        "n": 115,
+        "wholePct": 67.8,
+        "finPct": 86.1
+      }
+    ],
+    "topInitialResiduals": [],
+    "topFinalResiduals": [],
+    "topToneResiduals": [
+      [
+        "平聲 全清: 1 → 5",
+        18
+      ],
+      [
+        "平聲 全濁: 2 → 1",
+        15
+      ],
+      [
+        "平聲 次濁: 2 → 1",
+        13
+      ],
+      [
+        "去聲 全清: 5 → 3",
+        13
+      ],
+      [
+        "上聲 全濁: 6/5 → 1",
+        12
+      ],
+      [
+        "入聲 全清: 2 → 5",
+        12
+      ],
+      [
+        "去聲 次濁: 6/5 → 2",
+        11
+      ],
+      [
+        "去聲 全濁: 6/5 → 2",
+        11
+      ]
+    ]
+  },
+  "heldoutFold0": {
+    "table": "長汀.tsv",
+    "pronCol": "客拼",
+    "heldout": "fold 0/5",
+    "allChars": {
+      "n": 713,
+      "layer1Pct": 64,
+      "layer2Pct": 49.4,
+      "unionPct": 70.4
+    },
+    "strict1to1": {
+      "n": 422,
+      "layer1Pct": 63.3,
+      "unionPct": 69.4,
+      "iniPct": 85.1,
+      "finPct": 86.5,
+      "tonePct": 87.7
+    },
+    "perShe": [
+      {
+        "she": "通",
+        "n": 25,
+        "wholePct": 76,
+        "finPct": 92
+      },
+      {
+        "she": "江",
+        "n": 9,
+        "wholePct": 77.8,
+        "finPct": 88.9
+      },
+      {
+        "she": "止",
+        "n": 47,
+        "wholePct": 74.5,
+        "finPct": 89.4
+      },
+      {
+        "she": "遇",
+        "n": 31,
+        "wholePct": 64.5,
+        "finPct": 90.3
+      },
+      {
+        "she": "蟹",
+        "n": 31,
+        "wholePct": 64.5,
+        "finPct": 80.6
+      },
+      {
+        "she": "臻",
+        "n": 29,
+        "wholePct": 58.6,
+        "finPct": 89.7
+      },
+      {
+        "she": "山",
+        "n": 51,
+        "wholePct": 60.8,
+        "finPct": 74.5
+      },
+      {
+        "she": "效",
+        "n": 34,
+        "wholePct": 79.4,
+        "finPct": 88.2
+      },
+      {
+        "she": "果",
+        "n": 8,
+        "wholePct": 62.5,
+        "finPct": 87.5
+      },
+      {
+        "she": "假",
+        "n": 9,
+        "wholePct": 77.8,
+        "finPct": 88.9
+      },
+      {
+        "she": "宕",
+        "n": 41,
+        "wholePct": 80.5,
+        "finPct": 90.2
+      },
+      {
+        "she": "梗",
+        "n": 36,
+        "wholePct": 55.6,
+        "finPct": 86.1
+      },
+      {
+        "she": "曾",
+        "n": 11,
+        "wholePct": 63.6,
+        "finPct": 90.9
+      },
+      {
+        "she": "流",
+        "n": 35,
+        "wholePct": 82.9,
+        "finPct": 94.3
+      },
+      {
+        "she": "深",
+        "n": 6,
+        "wholePct": 66.7,
+        "finPct": 83.3
+      },
+      {
+        "she": "咸",
+        "n": 19,
+        "wholePct": 63.2,
+        "finPct": 73.7
+      }
+    ],
+    "topInitialResiduals": [],
+    "topFinalResiduals": [],
+    "topToneResiduals": [
+      [
+        "去聲 全清: 5 → 3",
+        5
+      ],
+      [
+        "平聲 全清: 1 → 5",
+        4
+      ],
+      [
+        "平聲 全濁: 2 → 1",
+        4
+      ]
+    ]
+  }
+}

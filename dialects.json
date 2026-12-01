@@ -94,9 +94,9 @@
         "音標": "客家語拼音方案 (臺灣客拼)",
         "標調方式": "數字調號"
       },
-      "status": "profiled",
-      "testCase": null,
-      "notes": "待建規則：尖音 zi/ci/si、[ə] 併寫 iim/iin/iib/iid、成音節 m/n。"
+      "status": "implemented",
+      "testCase": ["書開三宵上", "sau3"],
+      "notes": "尖音 zi/ci/si、[ɛ] 作 e、[ə] 作 iim/iin/iib/iid、成音節 m/n。"
     },
     {
       "slug": "changting",
@@ -113,9 +113,9 @@
         "音標": "客家語拼音方案 (臺灣客拼)",
         "標調方式": "數字調號"
       },
-      "status": "profiled",
-      "testCase": null,
-      "notes": "待建規則：無入聲五調、-ng 單鼻尾、j/q/x 與 zh/ch/sh 分立、o/oo 分立；字表尚含多字詞對齊待回核項。"
+      "status": "implemented",
+      "testCase": ["書開三宵上", "shoo3"],
+      "notes": "無入聲五調、-ng 單鼻尾、j/q/x 與 zh/ch/sh 分立、o/oo 分立；字表尚含多字詞對齊待回核項。"
     },
     {
       "slug": "shenzhen-baoan",
@@ -132,9 +132,9 @@
         "音標": "客家語拼音方案 (臺灣客拼)",
         "標調方式": "數字調號"
       },
-      "status": "profiled",
-      "testCase": null,
-      "notes": "待建規則：設 y 聲母、流攝讀 iu、詞條收錄最廣（14,934 字）。"
+      "status": "implemented",
+      "testCase": ["書開三宵上", "sau3"],
+      "notes": "設 y 聲母、泥來合流 l、流攝讀 iu、詞條收錄最廣（14,934 字）；母本未載調值。"
     },
     {
       "slug": "huiyang-1987",
@@ -151,9 +151,9 @@
         "音標": "客家語拼音方案 (臺灣客拼)",
         "標調方式": "數字調號"
       },
-      "status": "profiled",
-      "testCase": null,
-      "notes": "待建規則：泥來不混、遇三 u、保留 ian/iad；與惠陽淡水形成同區雙點對照。"
+      "status": "implemented",
+      "testCase": ["書開三宵上", "sau3"],
+      "notes": "泥來不混、遇三 u、保留 ian/iad；與惠陽淡水形成同區雙點對照。"
     },
     {
       "slug": "huiyang-danshui",
@@ -170,9 +170,9 @@
         "音標": "客家語拼音方案 (臺灣客拼)",
         "標調方式": "數字調號"
       },
-      "status": "profiled",
-      "testCase": null,
-      "notes": "待建規則：小樣本（991 字），泥來合流 l、遇三 iu、三四等無 i 介音。"
+      "status": "implemented",
+      "testCase": ["書開三宵上", "sau3"],
+      "notes": "小樣本（991 字），泥來合流 l、遇三 iu、山攝三四等無 i 介音（en/ed）。"
     },
     {
       "slug": "huidong-daling",
@@ -189,9 +189,9 @@
         "音標": "客家語拼音方案 (臺灣客拼)",
         "標調方式": "數字調號"
       },
-      "status": "profiled",
-      "testCase": null,
-      "notes": "待建規則：小樣本（914 字），惠東新惠音系對照驗證。"
+      "status": "implemented",
+      "testCase": ["書開三宵上", "sau3"],
+      "notes": "小樣本（914 字），惠東新惠音系對照驗證。"
     }
   ]
 }
