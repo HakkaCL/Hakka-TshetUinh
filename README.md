@@ -1,4 +1,4 @@
-# Hakka-TshetUinh｜客家話《切韻》推導規律與實證研究庫
+# Hakka-TshetUinh｜客家話《切韻》推導庫
 
 將 [`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables) 收錄的十個客家方言點（粵臺片梅惠小片 9 點 ＋ 閩西汀州片長汀 1 點）系統化形式為可執行的 `nk2028/tshet-uinh` 歷時音韻推導器，並自動產出《廣韻》畫像、全量實測記分板、嚴格一對一例外字庫與跨點音變總矩陣。
 
