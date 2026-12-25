@@ -12,4 +12,4 @@ The ESLint rule `rules/tagged-is.js`, ESLint style configuration in `eslint.conf
 ## 2. Empirical Character Tables & Tooling
 
 - All empirical benchmarks, Middle Chinese profiles, and strict 1-to-1 exception logs evaluate against [Hakka-Char-Tables](https://github.com/HakkaCL/Hakka-Char-Tables) (CC BY 4.0) without copying dictionary text or definitions into this repository.
-- Profiling and verification leverage [Sinitic-Lexicon-Skills](https://github.com/HakkaCL/Sinitic-Lexicon-Skills) (`dialect-tshet-uinh-deriver`, MIT) together with open Guangyun data from `nk2028/tshet-uinh-data`.
+- Profiling and verification leverage [Sinitic-Lexicon-Skills](https://github.com/HakkaCL/Sinitic-Lexicon-Skills) (`dialect-tshet-uinh-deriver`, MITNC-1.1) together with open Guangyun data from `nk2028/tshet-uinh-data`.

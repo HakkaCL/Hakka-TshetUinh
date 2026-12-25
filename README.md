@@ -80,5 +80,5 @@ npm run export-upstream -- wuhua --out-dir ../tshet-uinh-examples
 
 ## 授權與歸屬
 
-- 本倉庫程式碼、推導規則與分析報告採 [MIT License](LICENSE) 授權；從 `nk2028/tshet-uinh-examples` 移植／改寫之規則與 ESLint 外掛保留原作者版權聲明，詳見 [NOTICE.md](NOTICE.md)。
+- 本倉庫程式碼、推導規則與分析報告採 [MITNC-1.1](LICENSE)（MIT + No Capture）授權；從 `nk2028/tshet-uinh-examples` 移植／改寫之規則與 ESLint 外掛保留原作者之原始 MIT 授權與版權聲明，詳見 [LICENSE](LICENSE) 與 [NOTICE.md](NOTICE.md)。
 - 評測過程不複製原詞典釋義或書面版面；`Hakka-Char-Tables` 整理之字音對應資料本身歸屬 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)。

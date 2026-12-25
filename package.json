@@ -39,7 +39,7 @@
     "phonology"
   ],
   "author": "HakkaCL",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "tshet-uinh": "^0.15.1",
     "tshet-uinh-deriver-tools": "^0.2.0"
